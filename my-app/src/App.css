@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+
+body{
+    box-shadow: border-box;
+    overflow-x: hidden;
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+    
+}
+html{
+    overflow-x: hidden;
+}
+h3{
+    font-size: 23px !important;
+    margin: 10px 0px;
+}
+ol,ul{
+    list-style: decimal;
+    margin-left: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+li{
+    list-style: disc;
+}
+pre{
+    background-color: #555;
+    padding: 15px;
+    margin: 10px 0px;
+    overflow: auto;
+}
